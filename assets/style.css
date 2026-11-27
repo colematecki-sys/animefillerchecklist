@@ -121,3 +121,6 @@ footer.site a{color:var(--muted)}
 .req-form textarea{resize:vertical}
 .req-form input:focus,.req-form select:focus,.req-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 .callout h2{margin-top:0}
+aside.worth{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--accent2);border-radius:10px;padding:12px 16px;margin:14px 0}
+aside.worth h3{margin:0 0 4px;font-size:1.02rem}
+aside.worth p{margin:4px 0}
